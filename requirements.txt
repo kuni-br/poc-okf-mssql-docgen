@@ -1,0 +1,6 @@
+Jinja2
+pyodbc
+python-dotenv
+PyYAML
+requests
+tqdm
